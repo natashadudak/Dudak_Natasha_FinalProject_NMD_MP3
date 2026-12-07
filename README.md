@@ -51,7 +51,7 @@ All six data structures are implemented manually in C++.
 
 ## Completed Implementation
 
-- Music library with 12 song entries and one demo.
+- Music library with 10 full-length tracks.
 - Linked List playlist management.
 - Stack for playback history.
 - Circular Queue for upcoming songs.
@@ -68,19 +68,16 @@ All six data structures are implemented manually in C++.
 
 | ID | Song | Artist |
 |---|---|---|
-| 1 | Bad Romance | Lady Gaga |
-| 2 | Poker Face | Lady Gaga |
-| 3 | Ainda Bem | Marisa Monte |
-| 4 | Amor I Love You | Marisa Monte |
-| 5 | Stop The Wedding! | Ashe |
-| 6 | Till Forever Falls Apart | Ashe & FINNEAS |
-| 7 | Treat You Better | Shawn Mendes |
-| 8 | Stitches | Shawn Mendes |
-| 9 | Não Me Cutuca | Anitta |
-| 10 | JETSKI | Pedro Sampaio, Melody & MC Meno K |
-| 11 | Carnaval | Marina Sena & Psirico |
-| 12 | Penhasco | Luísa Sonza |
-| 13 | NMD Demo | NMD |
+| 1 | Brazilian Phonk With Heavy Bass Drop | Alex Morgan |
+| 2 | Bubuia | Céu |
+| 3 | Barquinho | Diogo Cadaval |
+| 4 | Cebola | Diogo Cadaval |
+| 5 | Vivo na Maré | Dom La Nena |
+| 6 | Guitarristas de Copacabana | Karina Buhr |
+| 7 | Brazilian Sunsets | Ketsa |
+| 8 | Caxangá | Lá Eles |
+| 9 | Cabidela | Mombojó |
+| 10 | Deixe-se Acreditar | Mombojó |
 
 ## Project Structure
 
@@ -224,19 +221,59 @@ or select their own local music files.
 This demonstration uses HTML, CSS and JavaScript.
 The main academic implementation remains in C++.
 
-## Copyright and Audio Files
+## Music Credits and Copyright
 
-Commercial music files are not included in this
-repository.
+This project is an educational, non-commercial
+music player developed for CS 210 at SDSU.
 
-Users can add legally obtained audio files to the
-local music directory.
+All music was obtained from the Free Music Archive.
+The original audio recordings remain unchanged.
 
-Files should be named according to their song IDs,
-from 01.mp3 to 12.mp3.
+Music ownership belongs to the respective artists
+and copyright holders.
 
-Personal music files are excluded from Git using
-the .gitignore file.
+### Music Attribution
+
+- Alex Morgan - Brazilian Phonk With Heavy Bass Drop
+  License: CC BY 4.0
+
+- Céu - Bubuia
+  License: CC BY-NC 3.0 US
+
+- Diogo Cadaval - Barquinho and Cebola
+  Album license: CC BY-NC-SA 4.0
+  Individual track licenses pending verification.
+
+- Dom La Nena - Vivo na Maré
+  Album license: CC BY-NC-ND
+  Individual track license pending verification.
+
+- Karina Buhr - Guitarristas de Copacabana
+  License: CC BY-NC-ND 3.0
+
+- Ketsa - Brazilian Sunsets
+  License: CC BY 4.0
+
+- Lá Eles - Caxangá
+  License: CC BY-NC-SA 3.0
+
+- Mombojó - Cabidela
+  Album license: CC BY-NC 3.0
+  Individual track license pending verification.
+
+- Mombojó - Deixe-se Acreditar
+  License: CC BY-NC 3.0 Brazil
+
+### Source
+
+https://freemusicarchive.org/
+
+### Creative Commons
+
+https://creativecommons.org/licenses/
+
+The music licenses are independent of the
+software source code.
 
 ## Known Issues and Current Limitations
 
