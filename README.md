@@ -246,6 +246,8 @@ and copyright holders.
 
 - Alex Morgan - Brazilian Phonk With Heavy Bass Drop
   License: CC BY 4.0
+    Source: https://freemusicarchive.org/music/alex-morgan/phonk-drift/brazilian-phonk-with-heavy-bass-drop/
+  License URL: https://creativecommons.org/licenses/by/4.0/v
 
 - Céu - Bubuia
   License: CC BY-NC 3.0 US
@@ -263,6 +265,8 @@ and copyright holders.
 
 - Ketsa - Brazilian Sunsets
   License: CC BY 4.0
+    Source: https://freemusicarchive.org/music/Ketsa/cc-by-free-to-use-for-anything/brazilian-sunsets/
+  License URL: https://creativecommons.org/licenses/by/4.0/
 
 - Lá Eles - Caxangá
   License: CC BY-NC-SA 3.0
@@ -273,6 +277,7 @@ and copyright holders.
 
 - Mombojó - Deixe-se Acreditar
   License: CC BY-NC 3.0 Brazil
+
 
 ### Source
 
