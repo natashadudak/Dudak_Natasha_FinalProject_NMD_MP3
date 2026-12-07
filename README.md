@@ -115,27 +115,28 @@ The C++ program was compiled and executed on macOS.
 
 Input:
 
-    Select: 1
+```text
+Select: 1
+```
 
 Output:
 
-    3. Ainda Bem - Marisa Monte (MPB)
-    4. Amor I Love You - Marisa Monte (MPB)
-    1. Bad Romance - Lady Gaga (Pop)
-    11. Carnaval - Marina Sena & Psirico (Dance)
-    10. JETSKI - Pedro Sampaio, Melody & MC Meno K (Dance)
-    13. NMD Demo - NMD (Instrumental)
-    9. Não Me Cutuca - Anitta (Funk)
-    12. Penhasco - Luísa Sonza (Pop)
-    2. Poker Face - Lady Gaga (Pop)
-    8. Stitches - Shawn Mendes (Pop)
-    5. Stop The Wedding! - Ashe (Pop)
-    6. Till Forever Falls Apart - Ashe & FINNEAS (Pop)
-    7. Treat You Better - Shawn Mendes (Pop)
+```text
+3. Barquinho - Diogo Cadaval (MPB)
+1. Brazilian Phonk With Heavy Bass Drop - Alex Morgan (Electronic)
+7. Brazilian Sunsets - Ketsa (Jazz)
+2. Bubuia - Ceu (MPB)
+9. Cabidela - Mombojo (Alternative)
+8. Caxanga - La Eles (Pop)
+4. Cebola - Diogo Cadaval (MPB)
+10. Deixe-se Acreditar - Mombojo (Alternative)
+6. Guitarristas de Copacabana - Karina Buhr (Alternative)
+5. Vivo na Mare - Dom La Nena (Pop)
+```
 
 Result: PASS
 
-The Binary Search Tree displays the music library
+The Binary Search Tree displays all ten songs
 in alphabetical order.
 
 ### Test 2 - Empty Playlist
