@@ -278,6 +278,14 @@ and copyright holders.
 - Mombojó - Deixe-se Acreditar
   License: CC BY-NC 3.0 Brazil
 
+  - [Bubuia - Céu](https://freemusicarchive.org/music/Ceu/Vagarosa/Bubuia/) — [CC BY-NC 3.0 US](https://creativecommons.org/licenses/by-nc/3.0/us/)
+
+- [Guitarristas de Copacabana - Karina Buhr](https://freemusicarchive.org/music/NeoBrazilians/November_Playlist/04_Guitarristas_de_Copacabana_1518/) — [CC BY-NC-ND 3.0](https://creativecommons.org/licenses/by-nc-nd/3.0/)
+
+- [Caxangá - Lá Eles](https://freemusicarchive.org/index.php/music/L_Eles/Infinito/subterraneorecords_-_Infinito_-_01_Caxanga/) — [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)
+
+- [Deixe-se Acreditar - Mombojó](https://freemusicarchive.org/music/Mombojo/Nadadenovo/mombojo_-_nadadenovo_-_02_-_deixe-se_acreditar/) — [CC BY-NC 3.0 Brazil](https://creativecommons.org/licenses/by-nc/3.0/br/)
+
 
 ### Source
 
