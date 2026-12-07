@@ -1,12 +1,6 @@
 # Private music folder
 /music/
 
-# Music licenses pending verification
-/docs/music/03.mp3
-/docs/music/04.mp3
-/docs/music/05.mp3
-/docs/music/09.mp3
-
 # Compiled files
 /code
 /main
@@ -21,6 +15,4 @@
 
 # VS Code settings
 .vscode/
-
-
 

@@ -244,47 +244,102 @@ and copyright holders.
 
 ### Music Attribution
 
-- Alex Morgan - Brazilian Phonk With Heavy Bass Drop
-  License: CC BY 4.0
-    Source: https://freemusicarchive.org/music/alex-morgan/phonk-drift/brazilian-phonk-with-heavy-bass-drop/
-  License URL: https://creativecommons.org/licenses/by/4.0/v
+All music recordings are used under their respective
+Creative Commons licenses for this educational,
+non-commercial project.
 
-- Céu - Bubuia
-  License: CC BY-NC 3.0 US
+The original audio recordings remain unchanged.
+All rights belong to the respective copyright holders.
 
-- Diogo Cadaval - Barquinho and Cebola
-  Album license: CC BY-NC-SA 4.0
-  Individual track licenses pending verification.
+#### 01. Alex Morgan - Brazilian Phonk With Heavy Bass Drop
 
-- Dom La Nena - Vivo na Maré
-  Album license: CC BY-NC-ND
-  Individual track license pending verification.
+- Artist: Alex Morgan
+- License: CC BY 4.0 International
+- Source: https://freemusicarchive.org/music/alex-morgan/phonk-drift/brazilian-phonk-with-heavy-bass-drop/
+- License URL: https://creativecommons.org/licenses/by/4.0/
 
-- Karina Buhr - Guitarristas de Copacabana
-  License: CC BY-NC-ND 3.0
+#### 02. Céu - Bubuia
 
-- Ketsa - Brazilian Sunsets
-  License: CC BY 4.0
-    Source: https://freemusicarchive.org/music/Ketsa/cc-by-free-to-use-for-anything/brazilian-sunsets/
-  License URL: https://creativecommons.org/licenses/by/4.0/
+- Artist: Céu
+- License: CC BY-NC 3.0 US
+- Copyright: 2009 Six Degrees Records
+- Source: https://freemusicarchive.org/music/Ceu/Vagarosa/Bubuia/
+- License URL: https://creativecommons.org/licenses/by-nc/3.0/us/
 
-- Lá Eles - Caxangá
-  License: CC BY-NC-SA 3.0
+#### 03. Diogo Cadaval - Barquinho
 
-- Mombojó - Cabidela
-  Album license: CC BY-NC 3.0
-  Individual track license pending verification.
+- Artist: Diogo Cadaval
+- Album: Sem Par
+- License: CC BY-NC-SA 4.0
+- Source: https://freemusicarchive.org/music/Diogo_Cadaval/none_given_1153/Diogo_Cadaval_-_Sem_Par_-_06_Barquinho
+- License URL: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
-- Mombojó - Deixe-se Acreditar
-  License: CC BY-NC 3.0 Brazil
+#### 04. Diogo Cadaval - Cebola
 
-  - [Bubuia - Céu](https://freemusicarchive.org/music/Ceu/Vagarosa/Bubuia/) — [CC BY-NC 3.0 US](https://creativecommons.org/licenses/by-nc/3.0/us/)
+- Artist: Diogo Cadaval
+- Album: Sem Par
+- License: CC BY-NC-SA 4.0
+- Source: https://freemusicarchive.org/music/Diogo_Cadaval/none_given_1153/Diogo_Cadaval_-_Sem_Par_-_01_Cebola
+- License URL: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
-- [Guitarristas de Copacabana - Karina Buhr](https://freemusicarchive.org/music/NeoBrazilians/November_Playlist/04_Guitarristas_de_Copacabana_1518/) — [CC BY-NC-ND 3.0](https://creativecommons.org/licenses/by-nc-nd/3.0/)
+#### 05. Dom La Nena - Vivo na Maré
 
-- [Caxangá - Lá Eles](https://freemusicarchive.org/index.php/music/L_Eles/Infinito/subterraneorecords_-_Infinito_-_01_Caxanga/) — [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/)
+- Artist: Dom La Nena
+- License: CC BY-NC-ND 4.0
+- Source: https://freemusicarchive.org/music/Dom_La_Nena/Live_on_WFMUs_This_Is_The_Modern_World_with_Trouble_-_March_31_2015/Vivo_Na_Mare
+- License URL: https://creativecommons.org/licenses/by-nc-nd/4.0/
 
-- [Deixe-se Acreditar - Mombojó](https://freemusicarchive.org/music/Mombojo/Nadadenovo/mombojo_-_nadadenovo_-_02_-_deixe-se_acreditar/) — [CC BY-NC 3.0 Brazil](https://creativecommons.org/licenses/by-nc/3.0/br/)
+#### 06. Karina Buhr - Guitarristas de Copacabana
+
+- Artist: Karina Buhr
+- License: CC BY-NC-ND 3.0
+- Source: https://freemusicarchive.org/music/Karina_Buhr/November_Playlist/04_Guitarristas_de_Copacabana_1518
+- License URL: https://creativecommons.org/licenses/by-nc-nd/3.0/
+
+#### 07. Ketsa - Brazilian Sunsets
+
+- Artist: Ketsa
+- License: CC BY 4.0 International
+- Source: https://freemusicarchive.org/music/Ketsa/cc-by-free-to-use-for-anything/brazilian-sunsets/
+- License URL: https://creativecommons.org/licenses/by/4.0/
+
+#### 08. Lá Eles - Caxangá
+
+- Artist: Lá Eles
+- Album: Infinito
+- License: CC BY-NC-SA 3.0
+- Source: https://freemusicarchive.org/music/L_Eles/Infinito/subterraneorecords_-_Infinito_-_01_Caxanga/
+- License URL: https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+#### 09. Mombojó - Cabidela
+
+- Artist: Mombojó
+- Album: Nadadenovo
+- License: CC BY-NC 3.0 Brazil
+- Source: https://freemusicarchive.org/music/Mombojo/Nadadenovo/mombojo_-_nadadenovo_-_01_-_cabidela
+- License URL: https://creativecommons.org/licenses/by-nc/3.0/br/
+
+#### 10. Mombojó - Deixe-se Acreditar
+
+- Artist: Mombojó
+- Album: Nadadenovo
+- License: CC BY-NC 3.0 Brazil
+- Source: https://freemusicarchive.org/music/Mombojo/Nadadenovo/mombojo_-_nadadenovo_-_02_-_deixe-se_acreditar/
+- License URL: https://creativecommons.org/licenses/by-nc/3.0/br/
+
+### Music Copyright Notice
+
+Music licenses were identified through the original
+MP3 metadata and Free Music Archive track information.
+
+This project is intended for educational and
+non-commercial purposes.
+
+The music licenses are independent of the software
+source code.
+
+Special thanks to all artists for making their
+music available through Creative Commons.
 
 
 ### Source
