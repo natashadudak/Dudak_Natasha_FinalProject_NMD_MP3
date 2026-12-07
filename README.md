@@ -16,11 +16,11 @@
 
 **Initial Proposal:** November 22, 2026
 
-**Last Updated:** December 6, 2026
+**Last Updated:** December 7, 2026
 
-**Project Status:** In Development
+**Project Status:** Completed CS 210 Final Project
 
-**Current Version:** v0.1.0 - Desktop Prototype
+**Current Version:** v1.0.0 - Desktop Prototype
 
 ## Project Overview
 
@@ -38,14 +38,14 @@ ESP32-S3 microcontroller.
 
 ## Data Structures
 
-| Data Structure | Implementation |
-|---|---|
-| Linked List | Playlist management |
-| Stack | Playback history |
-| Circular Queue | Upcoming songs |
-| Hash Table | Search by song ID |
-| Binary Search Tree | Alphabetical organization and title search |
-| Graph | Music recommendations using BFS |
+| Data Structure | Where | Why |
+|---|---|---|
+| Linked List | Playlist management | Allows dynamic insertion and removal of songs. |
+| Stack | Playback history | Uses LIFO to retrieve the most recently played previous song. |
+| Circular Queue | Upcoming songs | Uses FIFO to maintain playback order and reuse array positions. |
+| Hash Table | Song ID searching | Provides efficient lookup using hashing and linear probing. |
+| Binary Search Tree | Music library and title searching | Supports title searching and alphabetical traversal. |
+| Graph | Music recommendations | Connects songs by artist or genre and uses BFS to find related songs. |
 
 All six data structures are implemented manually in C++.
 
@@ -81,31 +81,61 @@ All six data structures are implemented manually in C++.
 
 ## Project Structure
 
+```text
+NMD MP3 Player/
     main.cpp
     README.md
     .gitignore
-    music/
     docs/
         index.html
-        demo.wav
+        music/
+            01.mp3
+            02.mp3
+            03.mp3
+            04.mp3
+            05.mp3
+            06.mp3
+            07.mp3
+            08.mp3
+            09.mp3
+            10.mp3
+```
 
 ## Compilation
 
-The program can be compiled using a C++11 compiler.
+Requirements:
 
-    g++ -std=c++11 -Wall -Wextra -pedantic main.cpp -o nmd_mp3
+- C++11 compatible compiler
+- macOS for desktop audio playback
+- Modern web browser for the web demonstration
+
+From the project root directory, run:
+
+```bash
+g++ -std=c++11 -Wall -Wextra -pedantic main.cpp -o nmd_mp3
+```
 
 ## Execution
 
-    ./nmd_mp3
+```bash
+./nmd_mp3
+```
 
 The program displays an interactive menu where users
 can select the available operations.
 
 To test audio playback, select option 7 and enter
-song ID 13.
+song ID 2.
 
-The demo audio file must be located at docs/demo.wav.
+The program plays Bubuia by Ceu.
+
+All ten audio files are located in docs/music/.
+
+To open the local web interface on macOS:
+
+```bash
+open docs/index.html
+```
 
 ## Sample Run
 
@@ -220,17 +250,27 @@ completed on December 6, 2026.
 
 ## Web Demonstration
 
-An independent web demonstration is included in
-docs/index.html.
+The project includes an independent interactive
+web demonstration developed using HTML, CSS
+and JavaScript.
 
-The design is inspired by the horizontal physical
-MP3 player that I plan to build.
+Features:
 
-The web player allows users to play the demo audio
-or select their own local music files.
+- Ten playable songs.
+- Song and artist information.
+- Play, pause, next, previous and stop controls.
+- Volume control.
+- Music selection.
+- Personal audio file selection.
+- Artist attribution.
 
-This demonstration uses HTML, CSS and JavaScript.
+Live Demo:
+https://natashadudak.github.io/Dudak_Natasha_FinalProject_NMD_MP3/
+
 The main academic implementation remains in C++.
+
+The web interface demonstrates the visual concept
+of the future physical MP3 player.
 
 ## Music Credits and Copyright
 
@@ -354,24 +394,35 @@ https://creativecommons.org/licenses/
 The music licenses are independent of the
 software source code.
 
-## Known Issues and Current Limitations
+## Known Limitations
 
+- Title searching is case-sensitive.
 - Desktop audio playback currently requires macOS.
-- Commercial MP3 files must be added locally.
-- The music library uses predefined song information.
-- Playlists are not saved after closing the program.
-- The desktop playback queue advances manually.
-- Volume changes apply to the next playback.
-- Array-based data structures have a fixed capacity.
-- The web demonstration is independent of the C++ code.
-- The physical ESP32-S3 device is not integrated yet.
+- Desktop volume changes apply to the next playback.
+- Playlists and playback history are not saved
+  permanently after closing the C++ program.
+- Desktop queue advancement is currently manual.
+- The web interface is independent of the C++ application.
+- ESP32 hardware integration has not been implemented yet.
+- Music distribution must respect the individual
+  Creative Commons licenses.
 
-## Remaining Work
+## Future Development
 
-- Complete additional functional tests.
-- Verify all audio playback controls.
-- Verify the web demonstration.
-- Improve software and hardware integration.
+The academic software requirements for CS 210
+have been completed and functionally tested.
+
+Future personal development will focus on:
+
+- ESP32-S3 hardware integration.
+- MicroSD storage.
+- Persistent playlists.
+- Automatic desktop queue advancement.
+- Cross-platform desktop audio support.
+- Physical device design and assembly.
+
+These improvements are planned for the future
+embedded systems version of the NMD MP3 Player.
 
 ## Future Hardware Development
 

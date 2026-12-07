@@ -1,5 +1,5 @@
 /*
-NMD MP# Player
+NMD MP3 Player
 Creator: Natasha Dudak
 SDSU - CS 210 - Fall 2026
 Professor: Dominic Dabish 
@@ -736,7 +736,7 @@ int main(){
      "Diogo Cadaval", "MPB", "docs/music/04.mp3"},
 
     {5, "Vivo na Mare",
-     "Dom La Nena", "Pop", "docs/music/05.mp3"},
+     "Dom La Nena", "Pop", "docs67/music/05.mp3"},
 
     {6, "Guitarristas de Copacabana",
      "Karina Buhr", "Alternative", "docs/music/06.mp3"},
