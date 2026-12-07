@@ -194,18 +194,28 @@ Result: PASS
 |---|---|
 | Compilation | PASS |
 | Main menu | PASS |
+| Music library display | PASS |
 | BST alphabetical traversal | PASS |
+| BST exact title searching | PASS |
 | Missing title handling | PASS |
 | Empty playlist handling | PASS |
 | Missing playlist song handling | PASS |
 | Invalid input handling | PASS |
-| Linked List insertion and removal | Pending additional testing |
-| Hash Table searching | Pending additional testing |
-| Circular Queue operations | Pending additional testing |
-| Stack playback history | Pending additional testing |
-| Graph BFS recommendations | Pending additional testing |
-| Audio playback | Pending additional testing |
-| Web player | Pending additional testing |
+| Linked List insertion and removal | PASS |
+| Hash Table searching | PASS |
+| Circular Queue operations | PASS |
+| Empty queue handling | PASS |
+| Stack playback history | PASS |
+| Empty history handling | PASS |
+| Graph BFS recommendations | PASS |
+| Audio playback on macOS | PASS |
+| Pause and resume | PASS |
+| Stop music | PASS |
+| Volume setting | PASS |
+| Local web player | PASS |
+
+All listed functional tests were successfully
+completed on December 6, 2026.
 
 ## Web Demonstration
 
