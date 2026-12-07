@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>NMD MP3 Player</title>
+
+    <style>
+
+        /* Page design / Design da pagina */
+
+        body {
+            background: #ece8ef;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: #403648;
+            padding: 30px 10px;
+        }
+
+        /* MP3 body / Corpo do MP3 */
+
+        .player {
+            background: #c8bbcf;
+            max-width: 650px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 28px;
+            box-shadow: 0 8px 24px #0002;
+        }
+
+        /* Horizontal design / Design horizontal */
+
+        .device {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        /* Display screen / Tela */
+
+        .screen {
+            background: #26212c;
+            color: white;
+            flex: 2;
+            min-width: 0;
+            padding: 15px;
+            border-radius: 12px;
+        }
+
+        .song-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-align: left;
+        }
+
+        .song-info div {
+            min-width: 0;
+            overflow-wrap: anywhere;
+        }
+
+        .album {
+            background: #80688f;
+            border-radius: 50%;
+            width: 65px;
+            height: 65px;
+            flex-shrink: 0;
+            line-height: 65px;
+            font-size: 32px;
+            text-align: center;
+        }
+
+        audio {
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        /* Circular controls / Controles circulares */
+
+        .wheel {
+            background: #f3edf6;
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        button {
+            border: none;
+            background: transparent;
+            color: #54445e;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        button:hover {
+            color: #8b559f;
+        }
+
+        .menu {
+            position: absolute;
+            top: 12px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .previous {
+            position: absolute;
+            left: 5px;
+            top: 43%;
+        }
+
+        .next {
+            position: absolute;
+            right: 5px;
+            top: 43%;
+        }
+
+        .play {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: #c8bbcf;
+            border-radius: 50%;
+            width: 55px;
+            height: 55px;
+            font-size: 20px;
+        }
+
+        .stop {
+            position: absolute;
+            bottom: 12px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Music library / Biblioteca musical */
+
+        .library {
+            max-width: 650px;
+            margin: 20px auto;
+        }
+
+        input, select {
+            max-width: 90%;
+            margin: 10px;
+        }
+
+        select {
+            background: #f3edf6;
+            color: #403648;
+            padding: 10px;
+            border: 1px solid #c8bbcf;
+            border-radius: 8px;
+        }
+
+        /* Music credits / Creditos musicais */
+
+        .credits {
+            max-width: 650px;
+            margin: 35px auto;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .credits a {
+            color: #54445e;
+        }
+
+        footer {
+            font-size: 12px;
+            margin-top: 25px;
+            line-height: 1.8;
+        }
+
+        /* Mobile design / Versao para celular */
+
+        @media (max-width: 430px) {
+
+            .player {
+                padding: 12px;
+            }
+
+            .device {
+                gap: 8px;
+            }
+
+            .wheel {
+                width: 110px;
+                height: 110px;
+            }
+
+            .play {
+                width: 37px;
+                height: 37px;
+                font-size: 14px;
+            }
+
+            .album {
+                display: none;
+            }
+
+            .screen {
+                padding: 10px;
+            }
+
+            h2 {
+                font-size: 16px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>NMD MP3 Player</h1>
+
+    <p>Offline Music System</p>
+
+    <div class="player">
+
+        <h3>N M D</h3>
+
+        <div class="device">
+
+            <div class="screen">
+
+                <p>NOW PLAYING</p>
+
+                <div class="song-info">
+
+                    <div class="album">&#9835;</div>
+
+                    <div>
+
+                        <h2 id="title">Loading...</h2>
+
+                        <p id="artist"></p>
+
+                    </div>
+
+                </div>
+
+                <audio id="audio" controls preload="metadata">
+                </audio>
+
+            </div>
+
+            <div class="wheel">
+
+                <button class="menu"
+                        onclick="openMenu()">
+                    MENU
+                </button>
+
+                <button class="previous"
+                        onclick="previous()"
+                        aria-label="Previous song">
+                    &#9198;
+                </button>
+
+                <button class="play"
+                        onclick="togglePlay()"
+                        aria-label="Play or pause">
+                    &#9199;
+                </button>
+
+                <button class="next"
+                        onclick="next()"
+                        aria-label="Next song">
+                    &#9197;
+                </button>
+
+                <button class="stop"
+                        onclick="stopMusic()"
+                        aria-label="Stop">
+                    &#9632;
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Music library / Biblioteca musical -->
+
+    <div class="library">
+
+        <h3>Music Library</h3>
+
+        <label for="songs">Select a song:</label>
+
+        <br>
+
+        <select id="songs"></select>
+
+        <p id="status">Ready to play.</p>
+
+        <p>Add your own music files:</p>
+
+        <input type="file"
+               id="files"
+               accept="audio/*"
+               multiple>
+
+        <p>
+            Your personal music files remain on your device.
+        </p>
+
+    </div>
+
+    <!-- Music credits / Creditos musicais -->
+
+    <div class="credits">
+
+        <h3>Music Credits</h3>
+
+        <p>
+            Brazilian Phonk With Heavy Bass Drop - Alex Morgan
+            <br>
+            Bubuia - Céu
+            <br>
+            Barquinho - Diogo Cadaval
+            <br>
+            Cebola - Diogo Cadaval
+            <br>
+            Vivo na Maré - Dom La Nena
+            <br>
+            Guitarristas de Copacabana - Karina Buhr
+            <br>
+            Brazilian Sunsets - Ketsa
+            <br>
+            Caxangá - Lá Eles
+            <br>
+            Cabidela - Mombojó
+            <br>
+            Deixe-se Acreditar - Mombojó
+        </p>
+
+        <p>
+
+            Music source:
+
+            <a href="https://freemusicarchive.org/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Free Music Archive
+
+            </a>
+
+        </p>
+
+        <p>
+            All music belongs to the respective artists
+            and copyright holders.
+        </p>
+
+        <p>
+            Educational and non-commercial project.
+        </p>
+
+        <p>
+            See the project README for music attribution
+            and license information.
+        </p>
+
+    </div>
+
+    <!-- Project information / Informacoes do projeto -->
+
+    <footer>
+
+        Creator: Natasha Dudak
+
+        <br>
+
+        San Diego State University
+
+        <br>
+
+        CS 210 - Fall 2026
+
+        <br>
+
+        Professor: Dominic Dabish
+
+        <br>
+
+        Final Project - C++ and Embedded Systems
+
+        <br>
+
+        Project Started: November 21, 2026
+
+        <br>
+
+        Version 0.1.0 - In Development
+
+    </footer>
+
+    <script>
+
+        // HTML elements / Elementos HTML
+
+        const audio = document.getElementById("audio");
+        const title = document.getElementById("title");
+        const artist = document.getElementById("artist");
+        const files = document.getElementById("files");
+        const songs = document.getElementById("songs");
+        const status = document.getElementById("status");
+
+        // Music catalog / Catalogo musical
+
+        const catalog = [
+
+            ["Brazilian Phonk With Heavy Bass Drop",
+             "Alex Morgan"],
+
+            ["Bubuia",
+             "Céu"],
+
+            ["Barquinho",
+             "Diogo Cadaval"],
+
+            ["Cebola",
+             "Diogo Cadaval"],
+
+            ["Vivo na Maré",
+             "Dom La Nena"],
+
+            ["Guitarristas de Copacabana",
+             "Karina Buhr"],
+
+            ["Brazilian Sunsets",
+             "Ketsa"],
+
+            ["Caxangá",
+             "Lá Eles"],
+
+            ["Cabidela",
+             "Mombojó"],
+
+            ["Deixe-se Acreditar",
+             "Mombojó"]
+
+        ];
+
+        let library = [];
+        let current = 0;
+
+        // Initialize library / Inicializar biblioteca
+
+        for (let i = 0; i < catalog.length; i++) {
+
+            let number = String(i + 1).padStart(2, "0");
+
+            library.push({
+
+                title: catalog[i][0],
+
+                artist: catalog[i][1],
+
+                file: "music/" + number + ".mp3"
+
+            });
+        }
+
+        // Display library / Mostrar biblioteca
+
+        function updateLibrary() {
+
+            songs.innerHTML = "";
+
+            for (let i = 0; i < library.length; i++) {
+
+                let option = document.createElement("option");
+
+                option.value = i;
+
+                option.textContent =
+                    library[i].title + " - " + library[i].artist;
+
+                songs.appendChild(option);
+            }
+
+            songs.value = current;
+        }
+
+        // Load song / Carregar musica
+
+        function loadSong() {
+
+            audio.pause();
+
+            let song = library[current];
+
+            audio.src = song.file;
+
+            title.textContent = song.title;
+
+            artist.textContent = song.artist;
+
+            songs.value = current;
+
+            status.textContent = "Ready to play.";
+        }
+
+        // Play audio / Reproduzir audio
+
+        function startAudio() {
+
+            audio.play().then(function() {
+
+                status.textContent = "Playing audio.";
+
+            }).catch(function() {
+
+                status.textContent =
+                    "Audio unavailable. Select another song.";
+            });
+        }
+
+        // Play and pause / Reproduzir e pausar
+
+        function togglePlay() {
+
+            if (audio.paused) {
+
+                startAudio();
+
+            } else {
+
+                audio.pause();
+
+                status.textContent = "Paused.";
+            }
+        }
+
+        // Next song / Proxima musica
+
+        function next() {
+
+            current = (current + 1) % library.length;
+
+            loadSong();
+
+            startAudio();
+        }
+
+        // Previous song / Musica anterior
+
+        function previous() {
+
+            current =
+                (current - 1 + library.length) % library.length;
+
+            loadSong();
+
+            startAudio();
+        }
+
+        // Stop audio / Parar audio
+
+        function stopMusic() {
+
+            audio.pause();
+
+            if (audio.readyState > 0) {
+
+                audio.currentTime = 0;
+            }
+
+            status.textContent = "Stopped.";
+        }
+
+        // Open menu / Abrir menu
+
+        function openMenu() {
+
+            songs.scrollIntoView({
+                behavior: "smooth",
+                block: "center"
+            });
+
+            songs.focus();
+        }
+
+        // Select song / Selecionar musica
+
+        songs.addEventListener("change", function() {
+
+            current = Number(songs.value);
+
+            loadSong();
+
+            startAudio();
+        });
+
+        // Add personal files / Adicionar arquivos pessoais
+
+        files.addEventListener("change", function() {
+
+            let selectedFiles = Array.from(files.files);
+
+            if (selectedFiles.length === 0) {
+                return;
+            }
+
+            let firstNewSong = library.length;
+
+            for (let file of selectedFiles) {
+
+                library.push({
+
+                    title: file.name,
+
+                    artist: "Local Music File",
+
+                    file: URL.createObjectURL(file)
+
+                });
+            }
+
+            current = firstNewSong;
+
+            updateLibrary();
+
+            loadSong();
+
+            startAudio();
+        });
+
+        // Automatically play next song
+        // Reproduzir automaticamente a proxima musica
+
+        audio.addEventListener("ended", function() {
+
+            next();
+        });
+
+        // Update playback status
+
+        audio.addEventListener("playing", function() {
+
+            status.textContent = "Playing audio.";
+        });
+
+        audio.addEventListener("pause", function() {
+
+            if (!audio.ended) {
+
+                status.textContent = "Paused.";
+            }
+        });
+
+        // Handle missing audio files
+
+        audio.addEventListener("error", function() {
+
+            status.textContent =
+                "Audio file unavailable. Select another song.";
+        });
+
+        // Start application / Iniciar programa
+
+        updateLibrary();
+
+        loadSong();
+
+    </script>
+
+</body>
+
+</html>
